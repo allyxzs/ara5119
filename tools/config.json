@@ -1,0 +1,33 @@
+{
+ "n": 5119,
+ "name": "Simulation Games Curator",
+ "function": "simulation games curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#06d6a0",
+ "layout": "quest",
+ "port": 51190,
+ "defaults": [
+  36.0,
+  9.0,
+  2.0,
+  9.0
+ ],
+ "result": [
+  27.0,
+  3.0,
+  27.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (simulations)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 96 V56 h18 v40 M48 96 V36 h18 v60 M72 96 V66 h18 v30 M16 96 h88\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"88\" cy=\"30\" r=\"10\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"5\"/></svg>"
+}
